@@ -1,9 +1,13 @@
 2nd year Computer Engineering student from Tunisia.
 
  -Currently building: an AI companion
+ 
  -Improving my Python, Java, C and web development
+ 
  -Goal: landing a software engineering internship
+ 
  -Reach me: fareszorgatii@gmail.com
+ 
 Tools I use:
 <img width="51" height="20" alt="CSS-663399" src="https://github.com/user-attachments/assets/3e07e5f1-83ce-4e76-8709-bb44a045403a" />
 <img width="85" height="20" alt="JavaScript-F7DF1E" src="https://github.com/user-attachments/assets/dec0c2f0-56fa-48ab-8601-f3ee6270378c" /><img width="65" height="20" alt="HTML5-E34F26" src="https://github.com/user-attachments/assets/14754e47-399c-4a1c-99c0-4fc11754a417" />
